@@ -1,0 +1,6 @@
+siozy\start\lightutils\handlers\InteractHandler.class
+siozy\start\lightutils\commands\VisionCommand.class
+siozy\start\lightutils\config\Config.class
+siozy\start\lightutils\commands\InfoCommand.class
+siozy\start\lightutils\LightUtils.class
+siozy\start\lightutils\handlers\JoinHandler.class

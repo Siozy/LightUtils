@@ -1,0 +1,20 @@
+interactEvents:
+  1:
+    x: 1
+    y: 1
+    z: 1
+    actions:
+      - "[cmd]"
+      - "[broadcast] он крут"
+      - "[msg] ты нажал на блок"
+      - "[jsonMessage] Нажми -> https://funtime.su"
+messages:
+  firstJoinMessage:
+    - "[player] hello"
+  joinMessage:
+    - "[player] hello"
+  onGetVision:
+    - "заюзал night vision"
+  alreadyHasVision: "уже имеете эффект"
+  infoMessage:
+    - "Помощь - "

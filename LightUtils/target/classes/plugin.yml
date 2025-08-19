@@ -1,0 +1,10 @@
+name: LightUtils
+version: '1.0'
+main: siozy.start.lightutils.LightUtils
+api-version: '1.16'
+commands:
+  vision:
+    aliases: []
+  info:
+    aliases:
+      - faq
